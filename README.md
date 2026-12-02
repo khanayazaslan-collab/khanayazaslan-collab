@@ -1,6 +1,3 @@
-# Merhaba, ben Docka 👋
-
-Fikirleri çalışan yazılımlara dönüştürüyorum. Web uygulamaları, masaüstü araçları ve etkileşimli deneyimler geliştiriyor; kullanılabilirlik ve anlaşılır dokümantasyona önem veriyorum.
 
 ## Öne çıkan projeler
 
@@ -9,8 +6,6 @@ Fikirleri çalışan yazılımlara dönüştürüyorum. Web uygulamaları, masa�
 - **[Evim Yönetim Sistemi (.NET)](https://github.com/khanayazaslan-collab/evim-yonetim-dotnet)** — ASP.NET Core 8, EF Core ve SQL Server LocalDB ile geliştirilmiş aile yönetimi uygulaması.
 - **[Çiz-Bil](https://github.com/khanayazaslan-collab/cizbil-drawing-game)** — Node.js ve WebSockets ile gerçek zamanlı çizim ve kelime tahmin oyunu.
 
-## Teknolojiler
 
 `C#` · `.NET` · `ASP.NET Core` · `PHP` · `MySQL` · `Python` · `Tkinter` · `JavaScript` · `Node.js` · `WebSockets`
 
-Yeni fikirleri prototipten kullanılabilir ürüne taşımayı ve projeleri geri bildirimle geliştirmeyi seviyorum.
